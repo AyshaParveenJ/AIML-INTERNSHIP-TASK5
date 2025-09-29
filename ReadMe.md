@@ -3,7 +3,7 @@
 ## Objective
 Practical implementation of **Decision Trees** and **Random Forests** for classification. The project focuses on:
 
-1.  **Overfitting Control**: Systematically diagnosing and mitigating **overfitting** using tree **depth ($\text{max\_depth}$) pruning**.
+1.  **Overfitting Control**: Systematically diagnosing and mitigating **overfitting** using tree **depth (max_depth) pruning**.
 
 2.  **Model Comparison**: Benchmarking the performance of the optimized single Decision Tree against the **Random Forest ensemble**.
 
