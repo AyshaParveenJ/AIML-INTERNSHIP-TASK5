@@ -1,15 +1,19 @@
-# Decision Trees & Random Forests Project
+# Tree Models Project Summary
 
-## Objective: In-Depth Exploration of Tree-Based Modeling
+## Objective
+Practical implementation of **Decision Trees** and **Random Forests** for classification. The project focuses on:
 
-The primary goal of this project is to gain **practical and analytical mastery** over tree-based ensemble learning techniques. This involves:
+1.  **Overfitting Control**: Systematically diagnosing and mitigating **overfitting** using tree **depth ($\text{max\_depth}$) pruning**.
 
-1.  **Fundamental Model Building:** Implementing and training both a single **Decision Tree Classifier** and the powerful **Random Forest Classifier** using real-world data.
+2.  **Model Comparison**: Benchmarking the performance of the optimized single Decision Tree against the **Random Forest ensemble**.
 
-2.  **Overfitting Analysis & Control:** Systematically diagnosing **overfitting** in the initial Decision Tree model and applying **pruning** techniques (specifically controlling `max_depth`) to optimize the model's performance on unseen data.
+3.  **Model Explainability**: Interpreting **feature importances** to understand predictive drivers.
 
-3.  **Ensemble Performance Evaluation:** Comparing the accuracy and stability of the single, optimized Decision Tree against the **Random Forest** ensemble to demonstrate the superiority of aggregation in reducing variance.
+4.  **Robust Evaluation**: Using **cross-validation** to confirm the model's generalized accuracy.
 
-4.  **Model Explainability:** Interpreting and visualizing **feature importances** extracted from the Random Forest to understand which input variables drive the predictive outcomes.
+## Key Insights
+* The unconstrained Decision Tree suffered from poor generalization. **Pruning** was essential for stabilization.
 
-5.  **Robust Evaluation:** Utilizing **cross-validation** to obtain a stable and reliable estimate of the final model's generalization capability, moving beyond single train/test splits.
+* The **Random Forest** consistently provided **higher and more stable** test accuracy compared to the single best Decision Tree, demonstrating the value of ensembling.
+
+* **Feature Importance** scores highlighted the few most **critical variables** that strongly influence the target prediction.
